@@ -1,4 +1,3 @@
 ## Change log
-### 4.3.1 
-* https://github.com/anotheria/ano-site/issues/54
-* https://github.com/anotheria/ano-site/issues/47
+
+The change log has moved to [CHANGELOG.md](https://github.com/anotheria/ano-site/blob/develop/CHANGELOG.md) in the repository, where it is kept up to date with every change.
